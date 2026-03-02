@@ -1,4 +1,4 @@
-# 🛒 Shopping App  
+#  Shopping App  
 ### Developed by Team Null Pointer
 
 
@@ -38,10 +38,11 @@ This project aims to solve these problems by creating a structured digital shopp
 - Frontend: HTML, CSS  
 - Backend: (Node.js – update as needed)
   
-## 📚 Academic Information
+##  Academic Information
 This project was developed as part of an academic requirement for the CSE program. It reflects our understanding of software development lifecycle, database integration, and system design principles.
 
 # Team Information
 **Team Name:** Null Pointer(3 members)
 **Name:** Ovi Das  
+**Registration no:** 2101011035
 
