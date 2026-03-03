@@ -43,6 +43,6 @@ This project was developed as part of an academic requirement for the CSE progra
 
 # Team Information
 **Team Name:** Null Pointer(3 members)
-**Name:** Ovi Das  
+**Name:** Ovi Das
 **Registration no:** 2101011035
 
